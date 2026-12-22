@@ -6,10 +6,25 @@
 <title>ahmad's portfolio</title>
 </head>
 <body>
+<header>    
     <h1>ahmad alsufy</h1>
+</header>  
+<main>
+<section id="About"></section>  
    <h2>About Me</h2>
     <p>I am learning full-stack web development.</p>
+</section>
    <h2>skills</h2>
+   <ul>
+    <li><html</li>
+    <li>css</li>
+    <li>javascript</li>
+   </ul>
+   <h2>steps</h2>
+   <ol>
+    <li>create a file</li>
+    <li>save the file</li>
+   </ol>
    <h2>useful links</h2>
    <a href="https://github.com/alah2321/Apex-training.-AHMAD-alsufy-">
    Visit Github
@@ -19,8 +34,15 @@
 
    <section id="contact">
    <h2>contact</h2>
-   </section>
-   <img
+   <form action="/contact" method="post">
+     <label for="email">email</label>
+     <input id="email"
+            name="email"
+            type="email" required>
+     <button type="submit">send</button>      
+</form>
+   </section>  
+    <img
    src="images/profile.jpg"
    alt="portrait of the developer"
    width="200">
@@ -29,6 +51,8 @@
      <img src="images/project.png"
           alt="portfolio project preview">
           <figcaption>My first project</figcaption>
-   </figure>       
+   </figure>
+</main>
+<footer>copyright 2026</footer>       
     </body>
     </html>
